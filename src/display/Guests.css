@@ -1,0 +1,52 @@
+.guest-page {
+  margin: 20px;
+  margin-top: 60px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 40px;
+}
+
+.guest-header {
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  font-weight: 700;
+  font-size: 25px;
+  text-align: center;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1.5fr 1.5fr 1.5fr;
+  text-align: center;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.guest-page .row:hover {
+  background: #eef2ff;
+  cursor: pointer;
+}
+
+.guest-details {
+  margin-top: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #f9fafb;
+  text-align: center;
+  padding: 12px;
+  width: 100%;
+}
+
+.details-button {
+  /* margin-top: 12px; */
+  border: 1px solid #cbd5e1;
+  cursor: pointer;
+}
+
+.details-sentence {
+  margin-top: 30px;
+  text-align: center;
+}
+.container {
+}
